@@ -6,6 +6,14 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.10.1] - 2026-12-09
+
+### Security
+
+- Update serde_json to 1.0.157 (RUSTSEC-2026-0650) and replace yanked
+  pin-project-lite and serde releases. These are build-time dependencies
+  of the BPF skeleton generator; the shipped binary is unaffected.
+
 ## [0.10.0] - 2026-09-27
 
 ### Added
