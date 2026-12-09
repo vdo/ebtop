@@ -7,7 +7,11 @@ all-features = true
 [advisories]
 version = 2
 yanked = "deny"
-ignore = []
+ignore = [
+  # chrono unmaintained, no fixed release. Only reached at build time via
+  # libbpf-cargo -> tracing-subscriber; drop once libbpf-cargo moves off it.
+  { id = "RUSTSEC-2026-0543", reason = "build-time only, no upgrade available" },
+]
 
 [licenses]
 version = 2
